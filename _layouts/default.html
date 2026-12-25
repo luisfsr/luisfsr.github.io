@@ -3,19 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página inicial</title>
+    <title>{{ page.title }} · Luis FSR</title>
+    <meta name="description" content="Espaço pessoal de Luis Fernando Sturmer Rosa: advogado e estudante de Engenharia de Software em Porto Alegre/RS. Projetos, estudos e histórias de vida.">
     <link rel="stylesheet" href="{{ site.baseurl }}/estilo.css">
     {% include head-custom.html %}
 </head>
 <body class="{{ page.body_class }}">
   <header>
-    <h1>Website de Luis FSR</h1>
-    <p>---</p>
+    <h1>Luis Fernando Sturmer Rosa</h1>
+    <p>Advogado e estudante de Engenharia de Software · Porto Alegre/RS</p>
   </header>
 
   <nav>
-    <a href="https://luisfsr.github.io/index.html">Início</a><br>
-    <a href="https://luisfsr.github.io/docs/genealogia.html">Genealogia</a>
+    <a href="{{ site.baseurl }}/index.html">Início</a>
+    <a href="{{ site.baseurl }}/docs/projetos.html">Projetos</a>
+    <a href="{{ site.baseurl }}/docs/genealogia.html">Genealogia</a>
+    <a href="https://github.com/luisfsr">GitHub</a>
   </nav>
 
   <main>
@@ -23,7 +26,7 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Luis FSR - Todos os direitos reservados</p>
+    <p>&copy; {{ site.time | date: "%Y" }} Luis FSR - Todos os direitos reservados</p>
   </footer>
 </body>
 </html>
