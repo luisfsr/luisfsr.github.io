@@ -18,10 +18,13 @@ indígena, tecidos em código, e carregam significado:
 
 - **O trançado do cabeçalho** significa **proteção** — como a
   cestaria que guarda o que importa.
-- **O pontilhado do fundo** significa **chuva**: transição e
-  renovação.
+- **O pontilhado do bloco na página inicial** significa
+  **chuva**: transição e renovação.
+- **O pontilhado do fundo de todo o site** é **algodão cru** —
+  a fibra natural sobre a qual tudo é tecido.
 
-Proteção no topo, chuva de renovação ao redor — e, no meio, uma
+Proteção no topo, chuva de renovação, algodão cru ao redor — e,
+no meio, uma
 transição de vida e de profissão acontecendo. A página de
 [Genealogia]({{ site.baseurl }}/docs/genealogia.html) guarda a
 outra ponta dessa história: de onde eu venho.
